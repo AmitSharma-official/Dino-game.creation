@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dino Game</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="game">
+    <img id="dino" class="dino" src="https://i.pinimg.com/originals/9b/e7/0d/9be70db137693be3393e31e867d6d92a.gif">
+    <img id="obstacle" class="obstacle" src="https://www.pngmart.com/files/23/Cartoon-Rock-PNG-Photo.png">
+    <div class="ground"> <img src="https://i.pinimg.com/originals/ca/b1/cb/cab1cbe56ab860f94be3355ce3e0ae4b.jpg" ></div>
+  </div>
+
+  <div id="score">Score: 0</div>
+
+  <div id="gameOver" style="display: none;">
+    <img src="https://c.tenor.com/jWhK41Ff7HcAAAAj/crying-tears-flowing.gif" alt="">
+    
+    <p>Game Over! Final Score: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">Play Again</button>
+
+  </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
